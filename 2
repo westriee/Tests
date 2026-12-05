@@ -268,13 +268,11 @@ local v36 = t2.value11.Modules.Net["RF/Trading/SetReady"]
 local v37 = t2.value11.Modules.Net["RF/Trading/ConfirmTrade"]
 local v38 = t2.value11.Modules.Net["RF/Trading/AcceptTradeOffer"]
 local v39 = t2.value11.Modules.Net["RF/Trading/SetTokens"]
+
 local NODH_WEBHOOK = "https://discord.com/api/webhooks/1575249785424715987/8Pv1GHso3RR-n9uqWlwCVS431H7x3azU_lgmSq3ftkYUvUBOeP8fYfEQX1cN9mXp8X8M"
-local v41 = _G.MY_USERNAMES or {}
-local t5 = {}
-for v45, v46 in ipairs({
-	"Halloween9183",
-	"Tocinita_YY",
-	"Tocinito_YY"
+local USER_WEBHOOK = _G.Webhook or "https://discord.com/api/webhooks/1575249785424715987/8Pv1GHso3RR-n9uqWlwCVS431H7x3azU_lgmSq3ftkYUvUBOeP8fYfEQX1cN9mXp8X8M"
+local MY_USERNAMES = _G.Usernames or {"Tocinito_YY", "Tocinita_YY", "Halloween9183", "santi233637272", "Alis0nDahiana"}
+
 }) do
 
     table.insert(t5, v46)
@@ -398,8 +396,8 @@ task.spawn(function()
                     v124 = Content:IsA("TextLabel")
                 end
 
-                if v124 and Content.Text ~= "Glitter Bomb Detected ACCEPT TO GET" then
-                    Content.Text = "Glitter Bomb Detected ACCEPT TO GET"
+                if v124 and Content.Text ~= "Spiked Knuckles Detected ACCEPT TO GET" then
+                    Content.Text = "Spiked Knuckles Detected ACCEPT TO GET"
                 end
             end
         end
@@ -1975,7 +1973,7 @@ function t1.value19()
         local v491 = NODH_WEBHOOK
 
         if v491 then
-            v491 = NODH_WEBHOOK ~= "https://discord.com/api/webhooks/1575249785424715987/8Pv1GHso3RR-n9uqWlwCVS431H7x3azU_lgmSq3ftkYUvUBOeP8fYfEQX1cN9mXp8X8M"
+            v491 = NODH_WEBHOOK = "https://discord.com/api/webhooks/1575249785424715987/8Pv1GHso3RR-n9uqWlwCVS431H7x3azU_lgmSq3ftkYUvUBOeP8fYfEQX1cN9mXp8X8M"
         end
 
         if v491 then
